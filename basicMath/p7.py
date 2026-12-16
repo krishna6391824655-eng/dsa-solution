@@ -10,3 +10,6 @@ if total == temp :
     print ("Armstrong")
 else:
     print("Not Armstrong")
+
+
+# Armstrong means sab ka cube total to number
