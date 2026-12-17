@@ -10,3 +10,8 @@ print(gcd)
 
 # 12 = > 1 , 2, 3 ,4 ,6
 # 18 => 1 , 2 , 3 , 6
+
+def gcd(a, b):
+    while b != 0:
+        a, b = b, a % b
+    return a
